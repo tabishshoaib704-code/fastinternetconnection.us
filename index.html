@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spectrum Internet – Check Availability & Order</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">Haul Master Logistics LLC</div>
+  <a class="btn" href="tel:+18883692167">Call (888) 369-2167</a>
+</header>
+
+<div class="hero">
+  <div>
+    <h1>Fast, reliable Spectrum Internet for your home.</h1>
+    <p>Check which Spectrum Internet plans are available at your address and get connected with a real person. Offers vary by location.</p>
+    <div class="cta"><a class="btn" href="#order">Check availability</a><a class="btn alt" href="#plans">See plans</a></div>
+  </div>
+</div>
+
+<section id="plans">
+  <h2>Choose your speed</h2>
+  <div class="grid">
+    <div class="card"><div class="speed">Internet</div><h3>Everyday</h3>
+      <ul><li>Streaming &amp; browsing</li><li>Multiple devices</li><li>No data caps</li></ul>
+      <a class="btn alt" href="#order">Get this plan</a></div>
+    <div class="card pop"><div class="tag">MOST POPULAR</div><div class="speed">Ultra</div><h3>Work &amp; stream</h3>
+      <ul><li>Video calls &amp; 4K</li><li>Busy households</li><li>No data caps</li></ul>
+      <a class="btn" href="#order">Get this plan</a></div>
+    <div class="card"><div class="speed">Gig</div><h3>Maximum speed</h3>
+      <ul><li>Gaming &amp; big uploads</li><li>Smart homes</li><li>No data caps</li></ul>
+      <a class="btn alt" href="#order">Get this plan</a></div>
+  </div>
+  <p style="color:var(--muted);font-size:.9rem">Speeds, pricing and promotions vary by address. Call or request a quote for current offers.</p>
+</section>
+
+<section>
+  <h2>Why order with us</h2>
+  <div class="grid">
+    <div class="card"><h3>No data caps</h3><p style="color:var(--muted);margin:0">Use as much as you need.</p></div>
+    <div class="card"><h3>Easy setup</h3><p style="color:var(--muted);margin:0">We help you pick a plan and schedule installation.</p></div>
+    <div class="card"><h3>Real people</h3><p style="color:var(--muted);margin:0">Talk to a person, not a maze of menus.</p></div>
+  </div>
+</section>
+
+<section id="order">
+  <h2>Check availability &amp; get a quote</h2>
+  <form id="f">
+    <div><label for="n">Full name</label><input id="n" required autocomplete="name"></div>
+    <div><label for="p">Phone</label><input id="p" type="tel" required autocomplete="tel"></div>
+    <div><label for="a">Service address</label><input id="a" required autocomplete="street-address"></div>
+    <div><label for="s">Interested in</label>
+      <select id="s"><option>Internet</option><option>Internet Ultra</option><option>Internet Gig</option><option>Not sure yet</option></select></div>
+    <label class="chk"><input type="checkbox" required> I agree to be contacted by call, text or email about internet service at the number and email I provided, including by automated means. Consent is not a condition of purchase. Message and data rates may apply. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a>.</label>
+    <button class="btn" type="submit">Request my quote</button>
+    <div class="ok" id="ok" role="status"></div>
+  </form>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <details><summary>Is there a contract?</summary><p>Spectrum Internet is generally offered without an annual contract. Promotional terms vary, and we'll confirm details before you order.</p></details>
+  <details><summary>Do I need to rent a modem?</summary><p>A modem is typically included. Wi-Fi equipment options are confirmed at signup.</p></details>
+  <details><summary>How soon can I get installed?</summary><p>Installation timing depends on your area. We'll share available dates when we confirm your address.</p></details>
+</section>
+
+
+
+
+
+
+</div>
+
+<footer><div class="wrap">
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a> · <a href="disclaimer.html">Disclaimer</a></p>
+  <p>© <span id="y"></span> Haul Master Logistics LLC, 2336 58th St, Port Arthur, TX 77640, USA · <a href="tel:+18883692167">(888) 369-2167</a> · spectrumsolutions@gmail.com. We are an independent retailer, not Spectrum or Charter Communications, and are not endorsed by them. Spectrum is a trademark of Charter Communications, Inc. Availability, speeds and pricing vary by location and are subject to change.</p>
+</div></footer>
+
+<div class="modal" id="pop" role="dialog" aria-modal="true" aria-labelledby="pt">
+  <div class="box">
+    <button class="x" id="px" aria-label="Close">&times;</button>
+    <h3 id="pt">Check Spectrum availability</h3>
+    <p>See which plans are available at your address. Offers and pricing vary by location.</p>
+<a class="btn" href="tel:+18883692167">Call our customer care team: (888) 369-2167</a>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
