@@ -1,6 +1,6 @@
 (function(){
   var m=document.getElementById("pop"),shown=false;
-  function open(){if(shown)return;try{if(sessionStorage.getItem("popSeen"))return}catch(e){}shown=true;m.classList.add("show");document.getElementById("px").focus()}
+  function open(){if(shown||!window.matchMedia("(hover:none) and (pointer:coarse)").matches)return;try{if(sessionStorage.getItem("popSeen"))return}catch(e){}shown=true;m.classList.add("show");document.getElementById("px").focus()}
   function close(){m.classList.remove("show");try{sessionStorage.setItem("popSeen","1")}catch(e){}}
   document.getElementById("px").onclick=close;
   m.addEventListener("click",function(e){if(e.target===m)close()});
