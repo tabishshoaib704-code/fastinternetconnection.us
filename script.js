@@ -5,7 +5,7 @@
   document.getElementById("px").onclick=close;
   m.addEventListener("click",function(e){if(e.target===m)close()});
   document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
-  setTimeout(open,8000);
+  open();
 })();
 document.getElementById("y").textContent=new Date().getFullYear();
 document.getElementById("f").addEventListener("submit",function(e){
